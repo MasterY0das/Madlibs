@@ -13,8 +13,7 @@ public class Kalburgi_Madlibs {
 
         Scanner scanner = new Scanner(System.in);
         
-        System.out.println("--- Welcome to the Mad Libs Wizarding Adventure! ---");
-        System.out.println("Please provide words for the following categories:");
+        System.out.println("Please provide word:");
         System.out.println("--------------------------------------------------");
 
         int startBracket;
@@ -24,26 +23,26 @@ public class Kalburgi_Madlibs {
             int endBracket = storyTemplate.indexOf("]", startBracket);
             
             if (endBracket == -1) {
-                System.out.println("Error: Incomplete placeholder found. Story will be printed as is from this point.");
+                System.out.println("Error");
                 break;
             }
             
-            String placeholderKey = storyTemplate.substring(startBracket + 1, endBracket);
+            String placeholder = storyTemplate.substring(startBracket + 1, endBracket);
 
-            String prompt = placeholderKey.substring(0, 1).toUpperCase() + placeholderKey.substring(1);
+            String prompt = placeholder.substring(0, 1).toUpperCase() + placeholder.substring(1);
             
             System.out.print("Enter a " + prompt + ": ");
             
-            String userInput = scanner.nextLine();
+            String Input = scanner.nextLine();
             
             storyTemplate = storyTemplate.substring(0, startBracket) +
-                            userInput +
+                            Input +
                             storyTemplate.substring(endBracket + 1);
         }
 
         scanner.close();
 
-        System.out.println("\n--- Your Completed Story ---\n");
+        System.out.println("\n--- Completed Story ---\n");
         System.out.println(storyTemplate);
     }
 }
