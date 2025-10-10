@@ -27,3 +27,9 @@ while ((startBracket = storyTemplate.indexOf("[")) != -1) {
     int endBracket = storyTemplate.indexOf("]", startBracket);
     // ... input and substitution logic here ...
 }
+
+## Example of code running
+
+![Alt text](Screenshot 2025-10-10 113503.png "Optional Title")
+
+
