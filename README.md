@@ -30,6 +30,6 @@ while ((startBracket = storyTemplate.indexOf("[")) != -1) {
 ```
 ## Example of code running
 
-![Alt text](Screenshot 2025-10-10 113503.png "Optional Title")
+![Alt text] (https://github.com/MasterY0das/Madlibs/blob/dd65928b6e7b348b1e0d34ab0a529a2533928563/Screenshot%202025-10-10%20113503.png)
 
 
