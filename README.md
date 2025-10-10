@@ -30,6 +30,12 @@ while ((startBracket = storyTemplate.indexOf("[")) != -1) {
 ```
 ## Example of code running
 
+**Example one**
+
 ![Alt text](https://github.com/MasterY0das/Madlibs/blob/dd65928b6e7b348b1e0d34ab0a529a2533928563/Screenshot%202025-10-10%20113503.png)
+
+**Example two**
+![Alt text] (https://github.com/MasterY0das/Madlibs/blob/32ab18eb8af929161f5a96b4b362f88f62497c9a/Screenshot%202025-10-10%20135408.png)
+
 
 
