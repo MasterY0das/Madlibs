@@ -6,17 +6,18 @@ This Java program functions as a **Mad Libs generator**. It fulfills the assignm
 1.  **User Interaction:** Prompting a user for various word types (nouns, adjectives, etc.).
 2.  **String Manipulation:** Dynamically substituting those words into a predefined story template.
 
-The program successfully handles **9 word substitutions** in a single pass.
+The program successfully handles **9 word substitutions** in a single pass. 
+(However it can handle as many as the user requires)
 
 ---
 
 ## Code Logic and Approach
 
-The program's core functionality is built around a **string iteration loop** that finds placeholder text (like `[object]`) and replaces it with user input using Java's built-in `String` methods.
+The program's core functionality is built around a **string iteration**  that finds placeholder text (like [object]) and replaces it with user input using Java's built-in `String` methods.
 
 ### 1. The Iteration Loop
 
-The main logic resides in a `while` loop that continues as long as it finds an opening square bracket (`[`), ensuring every word slot is filled.
+The logic resides in a `while` loop that continues as long as it finds an opening square bracket (`[`), ensuring every word slot is filled.
 
 **Code Snippet:**
 
@@ -25,7 +26,7 @@ int startBracket;
 // Loop while the opening bracket is found
 while ((startBracket = storyTemplate.indexOf("[")) != -1) {
     int endBracket = storyTemplate.indexOf("]", startBracket);
-    // ... input and substitution logic here ...
+    // ... logic here ...
 }
 ```
 ## Example of code running
