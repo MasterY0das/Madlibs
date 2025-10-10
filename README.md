@@ -1,6 +1,6 @@
-# 🧙‍♂️ Kalburgi_Madlibs: Word Substitution Generator
+# Kalburgi_Madlibs: Word Substitution Generator
 
-## 🎯 Program Goal
+## Program Goal
 
 This Java program functions as a **Mad Libs generator**. It fulfills the assignment objective by demonstrating core programming skills:
 1.  **User Interaction:** Prompting a user for various word types (nouns, adjectives, etc.).
@@ -10,7 +10,7 @@ The program successfully handles **9 word substitutions** in a single pass.
 
 ---
 
-## 🛠️ Code Logic and Approach
+## Code Logic and Approach
 
 The program's core functionality is built around a **string iteration loop** that finds placeholder text (like `[object]`) and replaces it with user input using Java's built-in `String` methods.
 
